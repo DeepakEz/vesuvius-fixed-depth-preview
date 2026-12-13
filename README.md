@@ -218,5 +218,5 @@ Checked on 2026-12-13 (release v5) by rescoring the saved maps of both measured 
 
 This extends Erwin Nieuwlaar's published PHerc 0343 workflow. Its MIT licence is in `LICENSE.upstream`. The models and CT come from their original sources under their own terms. This package contains no CT and no model weights.
 
-- **Code:** the code written for this package is under the MIT licence in `LICENSE`, which also lists what it does not cover.
+- **Code:** the code written for this package is under the MIT licence in `LICENSE`. `NOTICE` lists what that licence does not cover.
 - **Figures:** the images in `figures/` are derived from Vesuvius Challenge data ("Vesuvius Challenge – CT Scans of Herculaneum Papyri", [scrollprize.org/data](https://scrollprize.org/data)). They are shared under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), the data's licence. Changes: ink-model predictions rendered from the CT and placed beside the public ink labels.

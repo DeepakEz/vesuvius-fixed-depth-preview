@@ -1,0 +1,11 @@
+Scope of the MIT licence in LICENSE
+
+This licence covers the code written for this package (the files in tools/ other
+than those noted below). It does not cover:
+- the upstream PHerc 0343 workflow, which has its own MIT licence (LICENSE.upstream).
+  tools/render_compact_depth_view.py re-implements that workflow's map-reading
+  convention, and LICENSE.upstream applies to it as well;
+- the figures in figures/, which are derived from Vesuvius Challenge data and are
+  shared under CC BY-NC 4.0 (see README);
+- the CT data, labels and model weights, which come from their original sources
+  under their own terms.
