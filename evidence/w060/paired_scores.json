@@ -1,0 +1,52 @@
+{
+  "full": {
+    "average_precision": 0.5806011824745511,
+    "cutoff_at_75pct_pixel_precision": 1.2291040420532227,
+    "realised_pixel_precision": 0.750003732178846,
+    "centreline_recall_within_two_pixels": 0.34435379991412624
+  },
+  "compact": {
+    "average_precision": 0.5809594557116362,
+    "cutoff_at_75pct_pixel_precision": 1.2764825820922852,
+    "realised_pixel_precision": 0.750011140323515,
+    "centreline_recall_within_two_pixels": 0.3456419063975955
+  },
+  "labelled_pixels": 754826,
+  "labelled_ink_pixels": 169405,
+  "centreline_pixels": 2329,
+  "top_five_percent_jaccard": 0.9965470840632696,
+  "p95_abs_display_difference_out_of_255": 4.0,
+  "average_precision_delta": 0.00035827323708514935,
+  "centreline_recall_delta": 0.0012881064834692757,
+  "inference_seconds_full_compact": [
+    2766.840423095,
+    707.2032210160005
+  ],
+  "inference_speedup": 3.9123696568010966,
+  "numeric_gate_passed": true,
+  "threshold_scope": "within-fixture oracle precision, for a paired comparison",
+  "ct_registration": {
+    "input_crop_yxhw": [
+      1152,
+      2944,
+      768,
+      1024
+    ],
+    "label_crop_yxhw": [
+      1152,
+      2944,
+      768,
+      1024
+    ],
+    "label_shift_yx": [
+      0,
+      0
+    ],
+    "centre_correlation": 1.0,
+    "runner_up_centre_correlation": 0.9646739030128727,
+    "same_depth_order_correlation": 1.0,
+    "reversed_depth_order_correlation": 0.003296515011356617,
+    "supervised_pixels": 754882,
+    "ink_pixels": 169417
+  }
+}

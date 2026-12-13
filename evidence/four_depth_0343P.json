@@ -1,0 +1,36 @@
+{
+  "stock": {
+    "AP": 0.3425636106799159,
+    "false_ink_at_80_recall": 0.41028565600311906
+  },
+  "four_depth": {
+    "AP": 0.34830028786551587,
+    "false_ink_at_80_recall": 0.37268805517795034
+  },
+  "depths": [
+    -5,
+    0,
+    1,
+    5
+  ],
+  "fit_stat_depths": [
+    -6,
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "labelled_pixels": 2050871,
+  "labelled_ink": 227244,
+  "delta_ap": 0.005736677185599948,
+  "delta_false_ink": -0.03759760082516872,
+  "passes_quality_gate": false
+}

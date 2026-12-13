@@ -1,0 +1,24 @@
+{
+  "input_crop_yxhw": [
+    1736,
+    3016,
+    768,
+    1024
+  ],
+  "label_crop_yxhw": [
+    1736,
+    3016,
+    768,
+    1024
+  ],
+  "label_shift_yx": [
+    0,
+    0
+  ],
+  "centre_correlation": 0.9999993725974247,
+  "runner_up_centre_correlation": 0.9614890349695271,
+  "same_depth_order_correlation": 0.9999993556794462,
+  "reversed_depth_order_correlation": 0.04681507054218237,
+  "supervised_pixels": 596577,
+  "ink_pixels": 158812
+}

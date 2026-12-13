@@ -1,0 +1,176 @@
+{
+  "calibration": "Shared archival full calibration to isolate effect of integrating depths",
+  "depths": [
+    -5,
+    0,
+    1,
+    5
+  ],
+  "pixels_usable": 8809522,
+  "stock_fraction": 0.14865414945328476,
+  "integrated_fraction": 0.14865414945328476,
+  "boxes": [
+    {
+      "id": 1,
+      "row": "1",
+      "stock_flagged": 42718,
+      "candidate_flagged": 36997,
+      "overlap": 35765,
+      "stock_support_recall": 0.8372348892738424,
+      "jaccard": 0.8137656427758817
+    },
+    {
+      "id": 2,
+      "row": "1",
+      "stock_flagged": 11529,
+      "candidate_flagged": 11734,
+      "overlap": 10226,
+      "stock_support_recall": 0.8869806574724608,
+      "jaccard": 0.7843829101787221
+    },
+    {
+      "id": 3,
+      "row": "1",
+      "stock_flagged": 14328,
+      "candidate_flagged": 12972,
+      "overlap": 11073,
+      "stock_support_recall": 0.772822445561139,
+      "jaccard": 0.6823812164910334
+    },
+    {
+      "id": 4,
+      "row": "1",
+      "stock_flagged": 63580,
+      "candidate_flagged": 64391,
+      "overlap": 60680,
+      "stock_support_recall": 0.954388172381252,
+      "jaccard": 0.9017550638272578
+    },
+    {
+      "id": 5,
+      "row": "1",
+      "stock_flagged": 90316,
+      "candidate_flagged": 92981,
+      "overlap": 87432,
+      "stock_support_recall": 0.9680676735019266,
+      "jaccard": 0.9120325457674855
+    },
+    {
+      "id": 6,
+      "row": "1",
+      "stock_flagged": 42803,
+      "candidate_flagged": 39955,
+      "overlap": 36723,
+      "stock_support_recall": 0.8579538817372614,
+      "jaccard": 0.7977191267513848
+    },
+    {
+      "id": 7,
+      "row": "1",
+      "stock_flagged": 32227,
+      "candidate_flagged": 29589,
+      "overlap": 28598,
+      "stock_support_recall": 0.8873925590343501,
+      "jaccard": 0.8609187789752544
+    },
+    {
+      "id": 8,
+      "row": "1",
+      "stock_flagged": 49584,
+      "candidate_flagged": 49102,
+      "overlap": 47062,
+      "stock_support_recall": 0.9491368183284931,
+      "jaccard": 0.9116302494963583
+    },
+    {
+      "id": 9,
+      "row": "1",
+      "stock_flagged": 47466,
+      "candidate_flagged": 48907,
+      "overlap": 45639,
+      "stock_support_recall": 0.9615092908608267,
+      "jaccard": 0.8995742500098554
+    },
+    {
+      "id": 10,
+      "row": "1",
+      "stock_flagged": 45492,
+      "candidate_flagged": 45039,
+      "overlap": 42485,
+      "stock_support_recall": 0.9339004660160029,
+      "jaccard": 0.8842567539441368
+    },
+    {
+      "id": 11,
+      "row": "1",
+      "stock_flagged": 33299,
+      "candidate_flagged": 37843,
+      "overlap": 32701,
+      "stock_support_recall": 0.9820415027478303,
+      "jaccard": 0.8506802632605811
+    },
+    {
+      "id": 12,
+      "row": "1",
+      "stock_flagged": 78811,
+      "candidate_flagged": 83103,
+      "overlap": 74744,
+      "stock_support_recall": 0.9483955285429699,
+      "jaccard": 0.8574509578983596
+    },
+    {
+      "id": 13,
+      "row": "1",
+      "stock_flagged": 20231,
+      "candidate_flagged": 21944,
+      "overlap": 18878,
+      "stock_support_recall": 0.9331224358657506,
+      "jaccard": 0.8103189251835
+    },
+    {
+      "id": 14,
+      "row": "2",
+      "stock_flagged": 29295,
+      "candidate_flagged": 31558,
+      "overlap": 26846,
+      "stock_support_recall": 0.9164021164021164,
+      "jaccard": 0.7894257064721969
+    },
+    {
+      "id": 15,
+      "row": "2",
+      "stock_flagged": 40331,
+      "candidate_flagged": 38552,
+      "overlap": 36189,
+      "stock_support_recall": 0.8972998437926161,
+      "jaccard": 0.8476366702581158
+    },
+    {
+      "id": 16,
+      "row": "2",
+      "stock_flagged": 49825,
+      "candidate_flagged": 50930,
+      "overlap": 48675,
+      "stock_support_recall": 0.9769192172604114,
+      "jaccard": 0.9346198156682027
+    },
+    {
+      "id": 17,
+      "row": "2",
+      "stock_flagged": 48128,
+      "candidate_flagged": 51640,
+      "overlap": 47711,
+      "stock_support_recall": 0.9913356050531915,
+      "jaccard": 0.9165145897765911
+    },
+    {
+      "id": 18,
+      "row": "2",
+      "stock_flagged": 80470,
+      "candidate_flagged": 79444,
+      "overlap": 76311,
+      "stock_support_recall": 0.9483161426618616,
+      "jaccard": 0.9127782495843451
+    }
+  ]
+}

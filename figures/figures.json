@@ -1,0 +1,32 @@
+{
+ "w060": {
+  "fixture": "PHerc 1447 w060 (8.640 um)",
+  "whole_px": [
+   4126,
+   804
+  ],
+  "zoom_window_yxhw": [
+   512,
+   416,
+   256,
+   384
+  ],
+  "zoom_rule": "256x384 window, step 32, supervised share >= 0.99, max labelled-ink share; shown at 2x nearest-neighbour",
+  "zoom_ink_share": 0.472
+ },
+ "0841": {
+  "fixture": "PHerc 0841 w00 (9.366 um)",
+  "whole_px": [
+   4126,
+   804
+  ],
+  "zoom_window_yxhw": [
+   512,
+   0,
+   256,
+   384
+  ],
+  "zoom_rule": "256x384 window, step 32, supervised share >= 0.99, max labelled-ink share; shown at 2x nearest-neighbour",
+  "zoom_ink_share": 0.468
+ }
+}

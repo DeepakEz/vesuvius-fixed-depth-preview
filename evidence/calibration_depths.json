@@ -1,0 +1,315 @@
+{
+ "tool": "tools/compare_calibration_depths.py",
+ "w060": {
+  "fixture": "w060_fixed",
+  "maps": "identical cached +1 target maps for every arm; calibration only differs",
+  "arms": {
+   "single": {
+    "stat_depths": [
+     1
+    ],
+    "average_precision": 0.5709365707328204,
+    "centreline_recall": 0.30571060541004724,
+    "top_five_percent_jaccard_vs_full": 0.9461479446630534,
+    "p95_display_change_vs_full": 7.0,
+    "max_display_change_vs_full": 14,
+    "display_stretch": [
+     -0.7305094808340072,
+     3.515653651952745
+    ],
+    "models": {
+     "dnative": {
+      "mean": 0.2481085979137074,
+      "sd": 0.20009870594532936
+     },
+     "hecate": {
+      "mean": 0.08855721120783369,
+      "sd": 0.18795407013544782
+     },
+     "ink9-42": {
+      "mean": 0.13477328727470875,
+      "sd": 0.1884373431368795
+     },
+     "ink9-43": {
+      "mean": 0.10164560525502593,
+      "sd": 0.17504515608382706
+     }
+    },
+    "block_ap_change_vs_full": {
+     "blocks": 30,
+     "min": -0.024277618494034203,
+     "max": 0.005995024655573111,
+     "worse_than_minus_0_02": 3
+    }
+   },
+   "compact": {
+    "stat_depths": [
+     -15,
+     -10,
+     -5,
+     0,
+     5,
+     10,
+     15
+    ],
+    "average_precision": 0.5809576093774396,
+    "centreline_recall": 0.3456419063975955,
+    "top_five_percent_jaccard_vs_full": 0.9966484702297829,
+    "p95_display_change_vs_full": 4.0,
+    "max_display_change_vs_full": 8,
+    "display_stretch": [
+     -0.687277615070343,
+     3.6465363621711853
+    ],
+    "models": {
+     "dnative": {
+      "mean": 0.20767453122590082,
+      "sd": 0.1858045359679645
+     },
+     "hecate": {
+      "mean": 0.07943169365611719,
+      "sd": 0.15165808080973983
+     },
+     "ink9-42": {
+      "mean": 0.11588502187353589,
+      "sd": 0.17712860410417522
+     },
+     "ink9-43": {
+      "mean": 0.10322633802710716,
+      "sd": 0.17623596689851415
+     }
+    },
+    "block_ap_change_vs_full": {
+     "blocks": 30,
+     "min": -0.0012161623182170012,
+     "max": 0.005828111371714906,
+     "worse_than_minus_0_02": 0
+    }
+   },
+   "full": {
+    "stat_depths": [
+     -15,
+     -14,
+     -13,
+     -12,
+     -11,
+     -10,
+     -9,
+     -8,
+     -7,
+     -6,
+     -5,
+     -4,
+     -3,
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "average_precision": 0.5806011824745511,
+    "centreline_recall": 0.34435379991412624,
+    "top_five_percent_jaccard_vs_full": 1.0,
+    "p95_display_change_vs_full": 0.0,
+    "max_display_change_vs_full": 0,
+    "display_stretch": [
+     -0.6869302403926849,
+     3.6643984007835364
+    ],
+    "models": {
+     "dnative": {
+      "mean": 0.21418111494488298,
+      "sd": 0.19244719908563518
+     },
+     "hecate": {
+      "mean": 0.07961117335931539,
+      "sd": 0.15610419515412066
+     },
+     "ink9-42": {
+      "mean": 0.12025621462132234,
+      "sd": 0.18061803188282752
+     },
+     "ink9-43": {
+      "mean": 0.10570286780523566,
+      "sd": 0.17941288318687526
+     }
+    },
+    "block_ap_change_vs_full": {
+     "blocks": 30,
+     "min": 0.0,
+     "max": 0.0,
+     "worse_than_minus_0_02": 0
+    }
+   }
+  }
+ },
+ "0841_w00": {
+  "fixture": "w00_fixed",
+  "maps": "identical cached +1 target maps for every arm; calibration only differs",
+  "arms": {
+   "single": {
+    "stat_depths": [
+     1
+    ],
+    "average_precision": 0.6904962725723262,
+    "centreline_recall": 0.313540260908682,
+    "top_five_percent_jaccard_vs_full": 0.9065012021274013,
+    "p95_display_change_vs_full": 10.0,
+    "max_display_change_vs_full": 18,
+    "display_stretch": [
+     -0.9146745836734772,
+     2.8106436133384722
+    ],
+    "models": {
+     "dnative": {
+      "mean": 0.380643520508901,
+      "sd": 0.20467304637357733
+     },
+     "hecate": {
+      "mean": 0.1422009828084026,
+      "sd": 0.2503917739707071
+     },
+     "ink9-42": {
+      "mean": 0.1849070391866501,
+      "sd": 0.20150987945719162
+     },
+     "ink9-43": {
+      "mean": 0.22580886158084137,
+      "sd": 0.24268642804005797
+     }
+    },
+    "block_ap_change_vs_full": {
+     "blocks": 25,
+     "min": -0.0723476645179345,
+     "max": 0.016411540631674937,
+     "worse_than_minus_0_02": 2
+    }
+   },
+   "compact": {
+    "stat_depths": [
+     -15,
+     -10,
+     -5,
+     0,
+     5,
+     10,
+     15
+    ],
+    "average_precision": 0.7101893679963371,
+    "centreline_recall": 0.4421952316689159,
+    "top_five_percent_jaccard_vs_full": 0.9897097959700926,
+    "p95_display_change_vs_full": 2.0,
+    "max_display_change_vs_full": 3,
+    "display_stretch": [
+     -0.8868654298782349,
+     3.2422531604766855
+    ],
+    "models": {
+     "dnative": {
+      "mean": 0.3619207304589936,
+      "sd": 0.20954453670220893
+     },
+     "hecate": {
+      "mean": 0.09040655868583942,
+      "sd": 0.18437723275409443
+     },
+     "ink9-42": {
+      "mean": 0.18408585145150064,
+      "sd": 0.21065984195029322
+     },
+     "ink9-43": {
+      "mean": 0.21091221361239634,
+      "sd": 0.23967899756836591
+     }
+    },
+    "block_ap_change_vs_full": {
+     "blocks": 25,
+     "min": -0.0020856826644329862,
+     "max": 0.005829998533458669,
+     "worse_than_minus_0_02": 0
+    }
+   },
+   "full": {
+    "stat_depths": [
+     -15,
+     -14,
+     -13,
+     -12,
+     -11,
+     -10,
+     -9,
+     -8,
+     -7,
+     -6,
+     -5,
+     -4,
+     -3,
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "average_precision": 0.7084202895040662,
+    "centreline_recall": 0.4246513720197931,
+    "top_five_percent_jaccard_vs_full": 1.0,
+    "p95_display_change_vs_full": 0.0,
+    "max_display_change_vs_full": 0,
+    "display_stretch": [
+     -0.8950940275192261,
+     3.1646470928192123
+    ],
+    "models": {
+     "dnative": {
+      "mean": 0.3688853074845572,
+      "sd": 0.21122403668657652
+     },
+     "hecate": {
+      "mean": 0.09739972019728271,
+      "sd": 0.19209212355608324
+     },
+     "ink9-42": {
+      "mean": 0.19288071843304763,
+      "sd": 0.21167039806618776
+     },
+     "ink9-43": {
+      "mean": 0.2210208511183638,
+      "sd": 0.24398203056313855
+     }
+    },
+    "block_ap_change_vs_full": {
+     "blocks": 25,
+     "min": 0.0,
+     "max": 0.0,
+     "worse_than_minus_0_02": 0
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "tool": "tools/bootstrap_fixed_depth_pair.py",
+ "w060": {
+  "method": "Paired block bootstrap of the full and compact arms on one aligned fixture (descriptive).",
+  "seed": 20261213,
+  "resamples": 1000,
+  "whole_crop": {
+   "full": {
+    "average_precision": 0.5806011824745511,
+    "centreline_recall": 0.34435379991412624
+   },
+   "compact": {
+    "average_precision": 0.5809594557116362,
+    "centreline_recall": 0.3456419063975955
+   }
+  },
+  "unit_weight_check": "passed",
+  "block_sizes": {
+   "64": {
+    "blocks": 189,
+    "ap_full_interval": [
+     0.46593157633473675,
+     0.6795748786344723
+    ],
+    "ap_delta_interval": [
+     8.55373641907825e-05,
+     0.0006705572642891899
+    ],
+    "ap_delta_share_positive": 0.995,
+    "recall_delta_interval": [
+     -0.0018639115610935744,
+     0.005756308199496198
+    ],
+    "recall_defined_resamples": 992,
+    "recall_undefined_resamples": 8
+   },
+   "128": {
+    "blocks": 48,
+    "ap_full_interval": [
+     0.45038699309311186,
+     0.6848831019008792
+    ],
+    "ap_delta_interval": [
+     2.117510851305238e-05,
+     0.000832501732646057
+    ],
+    "ap_delta_share_positive": 0.979,
+    "recall_delta_interval": [
+     -0.00169158974887849,
+     0.005684910700584658
+    ],
+    "recall_defined_resamples": 1000,
+    "recall_undefined_resamples": 0
+   },
+   "256": {
+    "blocks": 12,
+    "ap_full_interval": [
+     0.4562652349196478,
+     0.6941544810701722
+    ],
+    "ap_delta_interval": [
+     0.00010196927896007901,
+     0.0008627034607269684
+    ],
+    "ap_delta_share_positive": 0.998,
+    "recall_delta_interval": [
+     -0.001799517994691048,
+     0.005503526043752855
+    ],
+    "recall_defined_resamples": 1000,
+    "recall_undefined_resamples": 0
+   }
+  }
+ },
+ "0841_w00": {
+  "method": "Paired block bootstrap of the full and compact arms on one aligned fixture (descriptive).",
+  "seed": 20261213,
+  "resamples": 1000,
+  "whole_crop": {
+   "full": {
+    "average_precision": 0.7084202895040662,
+    "centreline_recall": 0.4246513720197931
+   },
+   "compact": {
+    "average_precision": 0.7101893369941294,
+    "centreline_recall": 0.4421952316689159
+   }
+  },
+  "unit_weight_check": "passed",
+  "block_sizes": {
+   "64": {
+    "blocks": 154,
+    "ap_full_interval": [
+     0.6131462100481612,
+     0.7821737603001065
+    ],
+    "ap_delta_interval": [
+     0.0009479225010754655,
+     0.0027279597748354227
+    ],
+    "ap_delta_share_positive": 1.0,
+    "recall_delta_interval": [
+     0.0,
+     0.03232074945847356
+    ],
+    "recall_defined_resamples": 1000,
+    "recall_undefined_resamples": 0
+   },
+   "128": {
+    "blocks": 40,
+    "ap_full_interval": [
+     0.578928070973594,
+     0.8055738299401201
+    ],
+    "ap_delta_interval": [
+     0.0008134171425516368,
+     0.0028746618223169755
+    ],
+    "ap_delta_share_positive": 1.0,
+    "recall_delta_interval": [
+     0.0,
+     0.033429158750722394
+    ],
+    "recall_defined_resamples": 1000,
+    "recall_undefined_resamples": 0
+   },
+   "256": {
+    "blocks": 11,
+    "ap_full_interval": [
+     0.5249775300925839,
+     0.8210324433223777
+    ],
+    "ap_delta_interval": [
+     0.0007954030267195878,
+     0.003302065088536529
+    ],
+    "ap_delta_share_positive": 1.0,
+    "recall_delta_interval": [
+     0.0,
+     0.03204650257644976
+    ],
+    "recall_defined_resamples": 998,
+    "recall_undefined_resamples": 2
+   }
+  }
+ }
+}

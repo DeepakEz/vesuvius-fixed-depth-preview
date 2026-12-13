@@ -1,0 +1,24 @@
+{
+  "segment": "20260220213127-w00",
+  "render_shape": [
+    28,
+    4220,
+    4760
+  ],
+  "crop_yxhw": [
+    1736,
+    3016,
+    768,
+    1024
+  ],
+  "windows_passing": 40,
+  "valid_share": 0.999169667561849,
+  "strict_share_of_valid": 0.7585606130985939,
+  "ink_share_of_strict": 0.26620429788226374,
+  "rule": [
+    "sampled at render-pixel centres, as tools/bench_0841.py does. Strict region = validation AND supervision.",
+    "Rule (fixed before running): 768 x 1024 windows on a 64 px lattice, at least 8 px from every canvas edge; keep windows",
+    "whose all-layer valid share >= 0.95 and strict-region share of valid pixels >= 0.75 (amended from 0.90 on 12-10 after a geometry-only coverage check: max 0.823); choose the highest labelled-ink",
+    "share of strict valid pixels (ties: smallest row, then column)."
+  ]
+}

@@ -1,0 +1,90 @@
+[
+ {
+  "map": "w00_fixed__dnative__L66s26.tif",
+  "dtype": "uint8",
+  "shape": [
+   768,
+   1024
+  ],
+  "differences": 0,
+  "maximum": 0,
+  "p95": 0.0
+ },
+ {
+  "map": "w00_fixed__dnative__L66s26_reverse.tif",
+  "dtype": "uint8",
+  "shape": [
+   768,
+   1024
+  ],
+  "differences": 58,
+  "maximum": 1,
+  "p95": 0.0
+ },
+ {
+  "map": "w00_fixed__hecate__L66zc33.50.png",
+  "dtype": "uint8",
+  "shape": [
+   749,
+   999
+  ],
+  "differences": 0,
+  "maximum": 0,
+  "p95": 0.0
+ },
+ {
+  "map": "w00_fixed__hecate__L66zc33.50_reverse.png",
+  "dtype": "uint8",
+  "shape": [
+   749,
+   999
+  ],
+  "differences": 0,
+  "maximum": 0,
+  "p95": 0.0
+ },
+ {
+  "map": "w00_fixed__hybrid_3d2d-seed42__L66s26.tif",
+  "dtype": "uint8",
+  "shape": [
+   768,
+   1024
+  ],
+  "differences": 0,
+  "maximum": 0,
+  "p95": 0.0
+ },
+ {
+  "map": "w00_fixed__hybrid_3d2d-seed42__L66s26_reverse.tif",
+  "dtype": "uint8",
+  "shape": [
+   768,
+   1024
+  ],
+  "differences": 0,
+  "maximum": 0,
+  "p95": 0.0
+ },
+ {
+  "map": "w00_fixed__hybrid_3d2d-seed43__L66s26.tif",
+  "dtype": "uint8",
+  "shape": [
+   768,
+   1024
+  ],
+  "differences": 2933,
+  "maximum": 1,
+  "p95": 0.0
+ },
+ {
+  "map": "w00_fixed__hybrid_3d2d-seed43__L66s26_reverse.tif",
+  "dtype": "uint8",
+  "shape": [
+   768,
+   1024
+  ],
+  "differences": 3389,
+  "maximum": 1,
+  "p95": 0.0
+ }
+]

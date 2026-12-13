@@ -1,0 +1,34 @@
+{
+  "schedule": "compact",
+  "calibration_depths": [
+    -15,
+    -10,
+    -5,
+    0,
+    5,
+    10,
+    15
+  ],
+  "target_depth": 1,
+  "inference_depths": [
+    1,
+    0,
+    -5,
+    5,
+    -10,
+    10,
+    -15,
+    15
+  ],
+  "commands": [
+    [
+      "bash",
+      "arms_control/exact_sweep.sh",
+      "w00_fixed.zarr",
+      "arms/compact"
+    ]
+  ],
+  "inference_wall_seconds": 719.1164606349994,
+  "checked_model_map_count": 64,
+  "note": "Paths shortened to the run-relative names; no other field changed."
+}

@@ -1,0 +1,14 @@
+Python, torch, CUDA build, zarr, OpenCV, NumPy
+3.14.10 2.12.1+cu130 13.0 3.4.2 5.0.0 2.4.6
+e8370f1f88a211166056df62ea6fcfffe4a1063e
+0fb38c45b488e192566ea83ae36369cb6db92652
+ba0dd7c5cd1db44fbc8256b354d2c07795f2c2ad98ee351d47254f4cd3372ad0  repo/ink/scripts/run_depth_sweep.sh
+c9bb53912f54786ba1bcfa40d16e811bb5a52054cfb12926dc52b700fc51d034  repo/ink/scripts/run_ink.sh
+8249994e6da8d29a1c4005c518450456f570642da03531f10a874ee97f2e4a5a  repo/ink/scripts/hecate_prep.py
+eb5b8b48f5b51605b8896842c8b45018a29772f83ce06482b74e7586b9e24930  repo/ink/scripts/ensemble_maps.py
+c232c18a1a86cfb91257a00db13288202bb8ae33732ba26f7291a9b8adb8da59  ckpt/hecate.py
+24e05e1f5ee4fd222fe5fb64f4e67ab5ae55fde8c503aa45ec1817f7bcc76244  ckpt/dense_native-016000.rebuilt.pth
+e635558ae6a1a807a7e5ec1e83adfd45bc3c0ac53883ea43f1d4e085d62a9cab  ckpt/hybrid_3d2d-seed42_step-075000.pth
+2aeaa85a35ef28d7bc7bf3e848c4a6a91385e9132710927fdba41133c4ecb28f  ckpt/hybrid_3d2d-seed43_step-075000.pth
+809f4f10f7cb7afa19b4bee0f7d2ab31edd7e11b664f9f210cc9c17f22fcfe5d  ckpt/hecate_9.6um.pth
+NVIDIA GeForce RTX 4070, 595.99.02

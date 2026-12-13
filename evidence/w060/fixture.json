@@ -1,0 +1,32 @@
+{
+  "label_shape": [
+    4536,
+    8488
+  ],
+  "mesh_grid": [
+    1134,
+    2122
+  ],
+  "crop_yxhw": [
+    1152,
+    2944,
+    768,
+    1024
+  ],
+  "labeled_coverage": 0.9598821004231771,
+  "ink_share_positive": 0.22442845371859443,
+  "axis_aligned_xyz": [
+    [
+      3742,
+      2836,
+      11414
+    ],
+    [
+      4915,
+      3312,
+      12260
+    ]
+  ],
+  "bbox_128_chunks": 280,
+  "ct_bbox_bytes_if_uint8": 587202560
+}
